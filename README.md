@@ -14,6 +14,7 @@
 
   <p>
     <a href="https://github.com/pigeon-studios-uk/pigeon-vehicle-access/releases/latest"><strong>Download</strong></a> ·
+    <a href="https://pigeonstudios.co.uk/free/pigeon-vehicle-access/">Website</a> ·
     <a href="#installation">Install</a> ·
     <a href="#setting-up-vehicles">Set up vehicles</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
